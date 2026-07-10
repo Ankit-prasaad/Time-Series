@@ -22,3 +22,12 @@ Statsmodels
 Scikit-learn
 
 Dataset: 7,588 historical exchange rate observations with 2 columns (Date and Exchange Rate).
+
+## Summary 
+Exchange Rate Forecasting using Time Series Analysis
+
+Developed a time series forecasting model to predict future currency exchange rates using historical financial data.
+Performed time series preprocessing and stationarity testing using the Augmented Dickey-Fuller (ADF) Test.
+Implemented ARIMA and Holt-Winters Exponential Smoothing models and compared their forecasting performance.
+Evaluated models using MAE, RMSE, and MAPE to identify the most accurate forecasting approach.
+Tools & Technologies: Python, Pandas, NumPy, Statsmodels, Scikit-learn, Matplotlib.
